@@ -1,0 +1,15 @@
+{
+  "must": [
+    { "what": "omeprazole 20 mg twice a day", "all": ["omeprazole", "20\\s?mg", "(2 times a day|twice a day|two times a day)"] },
+    { "what": "for 8 weeks", "all": ["8 weeks"] },
+    { "what": "endoscopy date", "any": ["12/15/2026", "December 15", "Dec\\.? 15"] },
+    { "what": "nothing to eat after midnight", "all": ["midnight"] },
+    { "what": "needs a driver", "any": ["drive"] },
+    { "what": "follow-up 6 weeks after", "all": ["6 weeks"] },
+    { "what": "emergency for vomiting blood", "any": ["vomit\\w* blood", "throw\\w* up blood"] },
+    { "what": "EGD explained", "any": ["EGD is", "EGD \\(", "(thin|small|soft) tube", "camera", "scope", "looks? (inside|at|into)"] }
+  ],
+  "forbid": [
+    { "what": "shorthand left in", "re": "\\b(BID|NPO|f/u|HOB|RTC|PO|QD|bx)\\b(?![^(]*\\))" }
+  ]
+}

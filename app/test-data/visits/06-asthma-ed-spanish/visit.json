@@ -1,0 +1,11 @@
+{
+  "title": "Asthma, emergency visit (Spanish, grade 5)",
+  "blurb": "A 5-day prednisone course and a rescue inhaler, in Spanish at grade 5. Numbers must survive the translation: 40 mg, 5 days, 2 puffs, every 4 hours.",
+  "order": 6,
+  "patient": { "name": "Lucía Morales", "dob": "1989-12-02", "sex": "female" },
+  "visitDate": "2026-11-22",
+  "setting": "Emergency department",
+  "language": "es",
+  "grade": 5,
+  "audience": "patient"
+}

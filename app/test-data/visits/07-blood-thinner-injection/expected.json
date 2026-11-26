@@ -1,0 +1,13 @@
+{
+  "must": [
+    { "what": "keep apixaban 5 mg", "all": ["apixaban", "5\\s?mg", "(keep|continue|do not stop|don't stop)"] },
+    { "what": "stop ibuprofen", "all": ["ibuprofen", "(stop|no longer|do not take)"] },
+    { "what": "acetaminophen max 3,000 mg", "all": ["acetaminophen", "3,?000\\s?mg"] },
+    { "what": "physical therapy", "all": ["physical therap"] },
+    { "what": "follow-up in 6 weeks", "all": ["6 weeks"] }
+  ],
+  "forbid": [
+    { "what": "stop the blood thinner", "re": "(stop|pause|hold) (taking )?(the |your )?(apixaban|blood thinner)" },
+    { "what": "no follow-up", "re": "no follow-?up" }
+  ]
+}

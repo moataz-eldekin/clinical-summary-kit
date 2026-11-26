@@ -1,0 +1,11 @@
+{
+  "title": "Blood pressure, one medicine stops (Spanish)",
+  "blurb": "Hydrochlorothiazide stops because of low sodium and amlodipine starts. The summary is in Spanish, and the stop must be plain.",
+  "order": 2,
+  "patient": { "name": "Rosa Delgado", "dob": "1958-09-22", "sex": "female" },
+  "visitDate": "2026-11-20",
+  "setting": "Clinic visit",
+  "language": "es",
+  "grade": 6,
+  "audience": "patient"
+}

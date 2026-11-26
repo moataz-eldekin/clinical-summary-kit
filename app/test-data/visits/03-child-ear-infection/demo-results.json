@@ -1,0 +1,269 @@
+{
+  "facts": [
+    {
+      "label": "right ear pain and fever x 2 days",
+      "quote": "R ear pain and fever x 2 days.",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "Acute otitis media, right ear",
+      "name": "Acute otitis media, right ear",
+      "dose": null,
+      "quote": "Acute otitis media, right ear.",
+      "id": "D1",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Temperature 101.8",
+      "name": "Temperature",
+      "dose": "101.8",
+      "quote": "T 101.8, HR 118. R TM red and bulging.",
+      "id": "D2",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Heart rate 118",
+      "name": "Heart rate",
+      "dose": "118",
+      "quote": "T 101.8, HR 118. R TM red and bulging.",
+      "id": "D3",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Start amoxicillin 6 mL twice daily for 10 days",
+      "name": "amoxicillin",
+      "dose": "6 mL",
+      "previousDose": null,
+      "frequency": "twice daily",
+      "duration": "for 10 days",
+      "maxPerDay": null,
+      "action": "start",
+      "quote": "Amoxicillin 400 mg/5 mL suspension: give 6 mL by mouth twice daily for 10 days.",
+      "id": "R1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Start ibuprofen 7.5 mL every 6 hours as needed for pain or fever",
+      "name": "ibuprofen",
+      "dose": "7.5 mL",
+      "previousDose": null,
+      "frequency": "every 6 hours as needed for pain or fever",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "start",
+      "quote": "Ibuprofen 100 mg/5 mL: 7.5 mL every 6 hours as needed for pain or fever.",
+      "id": "R2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Follow-up if not better in 2 to 3 days with his pediatrician",
+      "name": "his pediatrician",
+      "when": "if not better in 2 to 3 days",
+      "date": null,
+      "quote": "Follow up with his pediatrician if not better in 2 to 3 days.",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    },
+    {
+      "label": "Plenty of fluids.",
+      "quote": "Plenty of fluids.",
+      "id": "H1",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Finish the whole course even if he feels better.",
+      "quote": "Finish the whole course even if he feels better.",
+      "id": "H2",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "fever above 102.2 after 48 to 72 hours on the antibiotic",
+      "warnAction": "call_clinic",
+      "quote": "Return or call if fever above 102.2 after 48 to 72 hours",
+      "id": "W1",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "swelling or redness behind the ear",
+      "warnAction": "call_clinic",
+      "quote": "swelling or redness behind the ear, or he will not drink.",
+      "id": "W2",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "he will not drink",
+      "warnAction": "call_clinic",
+      "quote": "swelling or redness behind the ear, or he will not drink.",
+      "id": "W3",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "a stiff neck",
+      "warnAction": "emergency",
+      "quote": "Go to the emergency department for a stiff neck",
+      "id": "W4",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "very sleepy and hard to wake",
+      "warnAction": "emergency",
+      "quote": "very sleepy and hard to wake, or trouble breathing.",
+      "id": "W5",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "trouble breathing",
+      "warnAction": "emergency",
+      "quote": "very sleepy and hard to wake, or trouble breathing.",
+      "id": "W6",
+      "kind": "warning",
+      "found": true
+    }
+  ],
+  "summaries": {
+    "en-5-caregiver": {
+      "sections": [
+        {
+          "key": "why",
+          "sentences": [
+            {
+              "text": "Your child came in for right ear pain and fever for 2 days.",
+              "facts": [
+                "V1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "found",
+          "sentences": [
+            {
+              "text": "Your child has an ear infection in the right ear.",
+              "facts": [
+                "D1"
+              ]
+            },
+            {
+              "text": "Your child's temperature was 101.8 and heart rate was 118.",
+              "facts": [
+                "D2",
+                "D3"
+              ]
+            },
+            {
+              "text": "The right eardrum was red and bulging.",
+              "facts": [
+                "D2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Start amoxicillin 6 mL 2 times a day for 10 days.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "Start ibuprofen 7.5 mL every 6 hours only if needed for pain or fever.",
+              "facts": [
+                "R2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tests",
+          "sentences": []
+        },
+        {
+          "key": "home",
+          "sentences": [
+            {
+              "text": "Give your child plenty of fluids.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "Finish the whole course of medicine even if your child feels better.",
+              "facts": [
+                "H2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "next",
+          "sentences": [
+            {
+              "text": "Follow up with your child's pediatrician if not better in 2 to 3 days.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "warning",
+          "sentences": [
+            {
+              "text": "Call the clinic if your child has a fever above 102.2 after 48 to 72 hours on the antibiotic.",
+              "facts": [
+                "W1"
+              ]
+            },
+            {
+              "text": "Call the clinic if your child has swelling or redness behind the ear.",
+              "facts": [
+                "W2"
+              ]
+            },
+            {
+              "text": "Call the clinic if your child will not drink.",
+              "facts": [
+                "W3"
+              ]
+            },
+            {
+              "text": "Go to the emergency department if your child has a stiff neck.",
+              "facts": [
+                "W4"
+              ]
+            },
+            {
+              "text": "Go to the emergency department if your child is very sleepy and hard to wake.",
+              "facts": [
+                "W5"
+              ]
+            },
+            {
+              "text": "Go to the emergency department if your child has trouble breathing.",
+              "facts": [
+                "W6"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "must": [
+    { "what": "stop hydrochlorothiazide", "all": ["hidroclorotiazida|hydrochlorothiazide", "(deje|dejar|ya no|no tome|suspend|pare)"] },
+    { "what": "start amlodipine 5 mg", "all": ["amlodipin", "5\\s?mg"] },
+    { "what": "keep lisinopril 20 mg", "all": ["lisinopril", "20\\s?mg"] },
+    { "what": "labs in 2 weeks", "all": ["2 semanas"] },
+    { "what": "visit in 4 weeks", "all": ["4 semanas"] },
+    { "what": "emergency for stroke signs", "any": ["emergencia", "911"] }
+  ],
+  "forbid": [
+    { "what": "keep taking hydrochlorothiazide", "re": "(siga|contin\\w+) (tomando )?(la )?(hidroclorotiazida|hydrochlorothiazide)" }
+  ]
+}

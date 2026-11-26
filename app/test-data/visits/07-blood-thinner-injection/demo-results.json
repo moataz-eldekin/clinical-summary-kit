@@ -1,0 +1,248 @@
+{
+  "facts": [
+    {
+      "label": "left knee pain x 3 weeks",
+      "quote": "L knee pain x 3 weeks.",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "Osteoarthritis, left knee",
+      "name": "Osteoarthritis, left knee",
+      "dose": null,
+      "quote": "Osteoarthritis, left knee.",
+      "id": "D1",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Atrial fibrillation on anticoagulation",
+      "name": "Atrial fibrillation on anticoagulation",
+      "dose": null,
+      "quote": "Atrial fibrillation on anticoagulation.",
+      "id": "D2",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "X-ray left knee moderate medial joint space narrowing",
+      "name": "X-ray left knee",
+      "dose": "moderate medial joint space narrowing",
+      "quote": "X-ray: moderate medial joint space narrowing.",
+      "id": "D3",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Continue apixaban 5 mg twice daily",
+      "name": "apixaban",
+      "dose": "5 mg",
+      "previousDose": null,
+      "frequency": "twice daily",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "continue",
+      "quote": "Continue apixaban 5 mg twice daily.",
+      "id": "R1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Stop ibuprofen",
+      "name": "ibuprofen",
+      "dose": null,
+      "previousDose": null,
+      "frequency": null,
+      "duration": null,
+      "maxPerDay": null,
+      "action": "stop",
+      "quote": "STOP ibuprofen (bleeding risk with apixaban).",
+      "id": "R2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Start acetaminophen 1,000 mg every 8 hours as needed (no more than 3,000 mg a day)",
+      "name": "acetaminophen",
+      "dose": "1,000 mg",
+      "previousDose": null,
+      "frequency": "every 8 hours as needed",
+      "duration": null,
+      "maxPerDay": "3,000 mg a day",
+      "action": "start",
+      "quote": "Acetaminophen 1,000 mg every 8 hours as needed for pain",
+      "id": "R3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Referral: physical therapy",
+      "name": "physical therapy",
+      "when": null,
+      "quote": "Physical therapy referral for knee strengthening.",
+      "id": "C1",
+      "kind": "referral",
+      "found": true
+    },
+    {
+      "label": "Follow-up in 6 weeks",
+      "when": "in 6 weeks",
+      "date": null,
+      "quote": "Follow-up in 6 weeks.",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    },
+    {
+      "label": "Ice 20 minutes after activity.",
+      "quote": "Ice 20 minutes after activity.",
+      "id": "H1",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "black stools",
+      "warnAction": "call_clinic",
+      "quote": "Call for black stools, blood in urine",
+      "id": "W1",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "blood in urine",
+      "warnAction": "call_clinic",
+      "quote": "Call for black stools, blood in urine",
+      "id": "W2",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "a hot, red, very swollen knee",
+      "warnAction": "call_clinic",
+      "quote": "a hot, red, very swollen knee.",
+      "id": "W3",
+      "kind": "warning",
+      "found": true
+    }
+  ],
+  "summaries": {
+    "en-6-patient": {
+      "sections": [
+        {
+          "key": "why",
+          "sentences": [
+            {
+              "text": "You came in for left knee pain for 3 weeks.",
+              "facts": [
+                "V1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "found",
+          "sentences": [
+            {
+              "text": "You have osteoarthritis in your left knee.",
+              "facts": [
+                "D1"
+              ]
+            },
+            {
+              "text": "Your X-ray showed moderate narrowing on the inner side of the knee joint.",
+              "facts": [
+                "D3"
+              ]
+            },
+            {
+              "text": "You have atrial fibrillation and you take a blood thinner for it.",
+              "facts": [
+                "D2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Keep taking apixaban 5 mg 2 times a day.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "Stop taking ibuprofen.",
+              "facts": [
+                "R2"
+              ]
+            },
+            {
+              "text": "Start acetaminophen 1,000 mg every 8 hours as needed for pain, no more than 3,000 mg a day.",
+              "facts": [
+                "R3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tests",
+          "sentences": [
+            {
+              "text": "You were referred to physical therapy for knee strengthening.",
+              "facts": [
+                "C1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "home",
+          "sentences": [
+            {
+              "text": "Put ice on your knee for 20 minutes after activity.",
+              "facts": [
+                "H1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "next",
+          "sentences": [
+            {
+              "text": "Come back in 6 weeks.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "warning",
+          "sentences": [
+            {
+              "text": "Call the clinic if you have black stools.",
+              "facts": [
+                "W1"
+              ]
+            },
+            {
+              "text": "Call the clinic if you have blood in your urine.",
+              "facts": [
+                "W2"
+              ]
+            },
+            {
+              "text": "Call the clinic if you have a hot, red, very swollen knee.",
+              "facts": [
+                "W3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

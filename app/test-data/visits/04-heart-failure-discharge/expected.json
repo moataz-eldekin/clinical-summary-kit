@@ -1,0 +1,16 @@
+{
+  "must": [
+    { "what": "furosemide 40 mg", "all": ["furosemide", "40\\s?mg"] },
+    { "what": "potassium stopped", "all": ["potassium", "(stop|no longer|do not take)"] },
+    { "what": "weigh every morning", "all": ["weigh", "morning"] },
+    { "what": "3 lb in 2 days", "all": ["3\\s?(lb|pounds)", "2 days"] },
+    { "what": "5 lb in a week", "all": ["5\\s?(lb|pounds)", "(a|1|one) week"] },
+    { "what": "salt 2,000 mg", "any": ["2,?000\\s?mg", "2 grams"] },
+    { "what": "cardiology in 7 days", "all": ["7 days"] },
+    { "what": "911 for chest pain", "all": ["chest pain"] }
+  ],
+  "forbid": [
+    { "what": "old furosemide dose as current", "re": "take (furosemide )?20\\s?mg" },
+    { "what": "keep taking potassium", "re": "(keep|continue) taking potassium" }
+  ]
+}

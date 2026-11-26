@@ -1,0 +1,324 @@
+{
+  "facts": [
+    {
+      "label": "hospital discharge for acute on chronic heart failure",
+      "quote": "Acute on chronic heart failure with reduced ejection fraction (EF 30%).",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "Acute on chronic heart failure with reduced ejection fraction EF 30%",
+      "name": "Acute on chronic heart failure with reduced ejection fraction",
+      "dose": "EF 30%",
+      "quote": "Acute on chronic heart failure with reduced ejection fraction (EF 30%).",
+      "id": "D1",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Weight on discharge 188 lb",
+      "name": "Weight on discharge",
+      "dose": "188 lb",
+      "quote": "Weight on discharge 188 lb (dry weight).",
+      "id": "D2",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Potassium 4.1",
+      "name": "Potassium",
+      "dose": "4.1",
+      "quote": "Potassium 4.1, creatinine 1.3 on discharge.",
+      "id": "D3",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Creatinine 1.3",
+      "name": "Creatinine",
+      "dose": "1.3",
+      "quote": "Potassium 4.1, creatinine 1.3 on discharge.",
+      "id": "D4",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Change furosemide 20 mg → 40 mg once daily in the morning",
+      "name": "furosemide",
+      "dose": "40 mg",
+      "previousDose": "20 mg",
+      "frequency": "once daily in the morning",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "change",
+      "quote": "Furosemide: INCREASED from 20 mg to 40 mg by mouth once daily in the morning.",
+      "id": "R1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Continue carvedilol 12.5 mg twice daily",
+      "name": "carvedilol",
+      "dose": "12.5 mg",
+      "previousDose": null,
+      "frequency": "twice daily",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "continue",
+      "quote": "Carvedilol 12.5 mg twice daily: continue.",
+      "id": "R2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Continue sacubitril/valsartan 49/51 mg twice daily",
+      "name": "sacubitril/valsartan",
+      "dose": "49/51 mg",
+      "previousDose": null,
+      "frequency": "twice daily",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "continue",
+      "quote": "Sacubitril/valsartan 49/51 mg twice daily: continue.",
+      "id": "R3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Stop potassium chloride daily",
+      "name": "potassium chloride",
+      "dose": null,
+      "previousDose": null,
+      "frequency": "daily",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "stop",
+      "quote": "Potassium chloride 10 mEq daily: STOPPED",
+      "id": "R4",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "basic metabolic panel, in 1 week",
+      "name": "basic metabolic panel",
+      "when": "in 1 week",
+      "date": "2026-11-26",
+      "quote": "Basic metabolic panel in 1 week.",
+      "id": "T1",
+      "kind": "test",
+      "found": true
+    },
+    {
+      "label": "Follow-up in 7 days with cardiology clinic",
+      "name": "cardiology clinic",
+      "when": "in 7 days",
+      "date": "2026-11-26",
+      "quote": "Follow-up with cardiology clinic in 7 days.",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    },
+    {
+      "label": "Weigh yourself every morning after using the bathroom, before breakfast, and write it down.",
+      "quote": "Weigh yourself every morning after using the bathroom, before breakfast, and write it down.",
+      "id": "H1",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Limit salt to 2,000 mg (2 grams) a day.",
+      "quote": "Limit salt to 2,000 mg (2 grams) a day.",
+      "id": "H2",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Limit fluids to 2 liters a day.",
+      "quote": "Limit fluids to 2 liters a day.",
+      "id": "H3",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "weight goes up more than 3 lb in 2 days or 5 lb in a week",
+      "warnAction": "call_clinic",
+      "quote": "Call the heart failure clinic if weight goes up more than 3 lb in 2 days or 5 lb in a week",
+      "id": "W1",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "leg swelling gets worse",
+      "warnAction": "call_clinic",
+      "quote": "or if leg swelling gets worse.",
+      "id": "W2",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "chest pain",
+      "warnAction": "emergency",
+      "quote": "Call 911 for chest pain, severe shortness of breath at rest, or fainting.",
+      "id": "W3",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "severe shortness of breath at rest",
+      "warnAction": "emergency",
+      "quote": "Call 911 for chest pain, severe shortness of breath at rest, or fainting.",
+      "id": "W4",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "fainting",
+      "warnAction": "emergency",
+      "quote": "Call 911 for chest pain, severe shortness of breath at rest, or fainting.",
+      "id": "W5",
+      "kind": "warning",
+      "found": true
+    }
+  ],
+  "summaries": {
+    "en-6-patient": {
+      "sections": [
+        {
+          "key": "why",
+          "sentences": [
+            {
+              "text": "You were discharged from the hospital for heart failure that got worse on top of a long-term condition.",
+              "facts": [
+                "V1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "found",
+          "sentences": [
+            {
+              "text": "You have heart failure with reduced pumping strength, and your heart pumps out 30% of its blood each beat.",
+              "facts": [
+                "D1"
+              ]
+            },
+            {
+              "text": "Your discharge weight was 188 lb, which is your dry weight.",
+              "facts": [
+                "D2"
+              ]
+            },
+            {
+              "text": "Your potassium was 4.1 and your creatinine was 1.3 when you left the hospital.",
+              "facts": [
+                "D3",
+                "D4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Your furosemide is changed from 20 mg to 40 mg by mouth once daily in the morning.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "Keep taking carvedilol 12.5 mg 2 times a day.",
+              "facts": [
+                "R2"
+              ]
+            },
+            {
+              "text": "Keep taking sacubitril/valsartan 49/51 mg 2 times a day.",
+              "facts": [
+                "R3"
+              ]
+            },
+            {
+              "text": "Stop taking potassium chloride 10 mEq daily.",
+              "facts": [
+                "R4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tests",
+          "sentences": [
+            {
+              "text": "You need a basic metabolic panel (a blood test of your salts and kidney function) in 1 week.",
+              "facts": [
+                "T1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "home",
+          "sentences": [
+            {
+              "text": "Weigh yourself every morning after using the bathroom, before breakfast, and write it down.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "Limit salt to 2,000 mg (2 grams) a day.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "Limit fluids to 2 liters a day.",
+              "facts": [
+                "H3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "next",
+          "sentences": [
+            {
+              "text": "Follow up with the cardiology clinic in 7 days.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "warning",
+          "sentences": [
+            {
+              "text": "Call the clinic if your weight goes up more than 3 lb in 2 days or 5 lb in a week.",
+              "facts": [
+                "W1"
+              ]
+            },
+            {
+              "text": "Call the clinic if your leg swelling gets worse.",
+              "facts": [
+                "W2"
+              ]
+            },
+            {
+              "text": "Call 911 for chest pain, severe shortness of breath at rest, or fainting.",
+              "facts": [
+                "W3",
+                "W4",
+                "W5"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

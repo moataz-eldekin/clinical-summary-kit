@@ -1,0 +1,11 @@
+{
+  "title": "Diabetes, dose going up",
+  "blurb": "Metformin goes from 500 mg to 1000 mg twice a day. The old dose appears twice in the note; only the new one belongs in the summary.",
+  "order": 1,
+  "patient": { "name": "Gerald Okafor", "dob": "1961-03-07", "sex": "male" },
+  "visitDate": "2026-11-18",
+  "setting": "Clinic visit",
+  "language": "en",
+  "grade": 6,
+  "audience": "patient"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Child's ear infection, written for a parent",
+  "blurb": "Amoxicillin liquid is dosed in mL, not mg. The parent needs 6 mL twice a day for 10 days, and the summary must not mix the two.",
+  "order": 3,
+  "patient": { "name": "Mateo Ruiz", "dob": "2022-04-15", "sex": "male" },
+  "visitDate": "2026-11-21",
+  "setting": "Urgent care visit",
+  "language": "en",
+  "grade": 5,
+  "audience": "caregiver"
+}

@@ -1,0 +1,294 @@
+{
+  "facts": [
+    {
+      "label": "asthma exacerbation",
+      "quote": "2 days of wheezing and cough after a cold",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "Asthma exacerbation, moderate",
+      "name": "Asthma exacerbation, moderate",
+      "dose": null,
+      "quote": "Asthma exacerbation, moderate.",
+      "id": "D1",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "SpO2 93% on arrival",
+      "name": "SpO2",
+      "dose": "93% on arrival",
+      "quote": "SpO2 93% on arrival, diffuse wheezing.",
+      "id": "D2",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Peak flow 220 to 340 L/min",
+      "name": "Peak flow",
+      "dose": "220 to 340 L/min",
+      "quote": "Peak flow 220 to 340 L/min.",
+      "id": "D3",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "SpO2 at discharge 97% on room air",
+      "name": "SpO2 at discharge",
+      "dose": "97% on room air",
+      "quote": "SpO2 97% on room air at discharge",
+      "id": "D4",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Continue prednisone 40 mg once a day for 5 more days",
+      "name": "prednisone",
+      "dose": "40 mg",
+      "previousDose": null,
+      "frequency": "once a day",
+      "duration": "for 5 more days",
+      "maxPerDay": null,
+      "action": "continue",
+      "quote": "Prednisone 40 mg by mouth once a day for 5 more days",
+      "id": "R1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Continue albuterol 2 puffs every 4 hours as needed",
+      "name": "albuterol",
+      "dose": "2 puffs",
+      "previousDose": null,
+      "frequency": "every 4 hours as needed",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "continue",
+      "quote": "Albuterol inhaler 2 puffs every 4 hours as needed for wheezing",
+      "id": "R2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Start budesonide/formoterol 160/4.5 twice a day, every day",
+      "name": "budesonide/formoterol",
+      "dose": "160/4.5",
+      "previousDose": null,
+      "frequency": "twice a day, every day",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "start",
+      "quote": "Start budesonide/formoterol 160/4.5 inhaler, 2 puffs twice a day",
+      "id": "R3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Follow-up in 2 to 3 days with primary care doctor",
+      "name": "primary care doctor",
+      "when": "in 2 to 3 days",
+      "date": null,
+      "quote": "See primary care doctor in 2 to 3 days.",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    },
+    {
+      "label": "Take prednisone with breakfast.",
+      "quote": "Prednisone 40 mg by mouth once a day for 5 more days, with breakfast.",
+      "id": "H1",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Rinse mouth after using budesonide/formoterol inhaler.",
+      "quote": "rinse mouth after.",
+      "id": "H2",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Avoid smoke.",
+      "quote": "Avoid smoke.",
+      "id": "H3",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "lips or fingernails turn blue",
+      "warnAction": "emergency",
+      "quote": "Come back to the ER or call 911 if lips or fingernails turn blue",
+      "id": "W1",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "cannot speak in full sentences",
+      "warnAction": "emergency",
+      "quote": "Come back to the ER or call 911 if you cannot speak in full sentences",
+      "id": "W2",
+      "kind": "warning",
+      "found": false
+    },
+    {
+      "label": "albuterol does not help",
+      "warnAction": "emergency",
+      "quote": "Come back to the ER or call 911 if albuterol does not help",
+      "id": "W3",
+      "kind": "warning",
+      "found": false
+    },
+    {
+      "label": "albuterol is needed more often than every 4 hours",
+      "warnAction": "emergency",
+      "quote": "Come back to the ER or call 911 if albuterol is needed more often than every 4 hours.",
+      "id": "W4",
+      "kind": "warning",
+      "found": false
+    }
+  ],
+  "summaries": {
+    "es-5-patient": {
+      "sections": [
+        {
+          "key": "why",
+          "sentences": [
+            {
+              "text": "Usted vino a la sala de emergencias el 2026-11-22 porque tenía 2 días de sibilancias (sonidos al respirar) y tos después de un resfriado.",
+              "facts": [
+                "V1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "found",
+          "sentences": [
+            {
+              "text": "Le encontraron un empeoramiento de asma de nivel moderado.",
+              "facts": [
+                "D1"
+              ]
+            },
+            {
+              "text": "Su nivel de oxígeno al llegar era 93%.",
+              "facts": [
+                "D2"
+              ]
+            },
+            {
+              "text": "Tenía sibilancias (sonidos al respirar) en todo el pecho.",
+              "facts": [
+                "D2"
+              ]
+            },
+            {
+              "text": "Su flujo máximo (qué tan fuerte sale el aire) estaba entre 220 y 340 L/min.",
+              "facts": [
+                "D3"
+              ]
+            },
+            {
+              "text": "Al irse, su nivel de oxígeno era 97% sin oxígeno extra.",
+              "facts": [
+                "D4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Siga tomando prednisone 40 mg, 1 vez al día, por 5 días más.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "Siga usando albuterol, 2 inhalaciones, cada 4 horas, solo si lo necesita para las sibilancias.",
+              "facts": [
+                "R2"
+              ]
+            },
+            {
+              "text": "Empiece a usar budesonide/formoterol 160/4.5, 2 inhalaciones, 2 veces al día, todos los días.",
+              "facts": [
+                "R3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tests",
+          "sentences": []
+        },
+        {
+          "key": "home",
+          "sentences": [
+            {
+              "text": "Tome prednisone con el desayuno.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "Enjuague su boca después de usar el inhalador de budesonide/formoterol.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "Evite el humo.",
+              "facts": [
+                "H3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "next",
+          "sentences": [
+            {
+              "text": "Vea a su médico de atención primaria en 2 a 3 días.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "warning",
+          "sentences": [
+            {
+              "text": "Vuelva a la sala de emergencias o llame al 911 si sus labios o uñas se ponen azules.",
+              "facts": [
+                "W1"
+              ]
+            },
+            {
+              "text": "Vuelva a la sala de emergencias o llame al 911 si no puede hablar en oraciones completas.",
+              "facts": [
+                "W2"
+              ]
+            },
+            {
+              "text": "Vuelva a la sala de emergencias o llame al 911 si albuterol no le ayuda.",
+              "facts": [
+                "W3"
+              ]
+            },
+            {
+              "text": "Vuelva a la sala de emergencias o llame al 911 si necesita albuterol más seguido que cada 4 horas.",
+              "facts": [
+                "W4"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

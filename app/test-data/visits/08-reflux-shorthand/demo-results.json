@@ -1,0 +1,255 @@
+{
+  "facts": [
+    {
+      "label": "follow-up for GERD symptoms refractory to omeprazole",
+      "quote": "GERD sx x 6 mo despite omeprazole 20 mg PO QD",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "GERD, refractory to daily PPI",
+      "name": "GERD, refractory to daily PPI",
+      "dose": null,
+      "quote": "GERD, refractory to daily PPI",
+      "id": "D1",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Dysphagia, solids",
+      "name": "Dysphagia, solids",
+      "dose": null,
+      "quote": "Dysphagia, solids. R/o stricture vs EoE",
+      "id": "D2",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Change omeprazole 20 mg → 20 mg BID x 8 wk",
+      "name": "omeprazole",
+      "dose": "20 mg",
+      "previousDose": "20 mg",
+      "frequency": "BID",
+      "duration": "x 8 wk",
+      "maxPerDay": null,
+      "action": "change",
+      "quote": "Incr omeprazole to 20 mg PO BID, 30 min before bkfst and dinner, x 8 wk",
+      "id": "R1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "EGD, 12/15/2026 at 8:00 AM",
+      "name": "EGD",
+      "when": "12/15/2026 at 8:00 AM",
+      "date": "2026-12-15",
+      "quote": "EGD sched 12/15/2026 at 8:00 AM",
+      "id": "T1",
+      "kind": "test",
+      "found": true
+    },
+    {
+      "label": "Follow-up 6 wk after EGD with GI clinic",
+      "name": "GI clinic",
+      "when": "6 wk after EGD",
+      "date": null,
+      "quote": "f/u GI clinic 6 wk after EGD to review bx results",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    },
+    {
+      "label": "Take omeprazole 30 min before bkfst and dinner",
+      "quote": "30 min before bkfst and dinner",
+      "id": "H1",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "NPO after MN the night before",
+      "quote": "NPO after MN the night before",
+      "id": "H2",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Needs a driver",
+      "quote": "Needs a driver",
+      "id": "H3",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Elevate HOB 6 in",
+      "quote": "Elevate HOB 6 in",
+      "id": "H4",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Avoid meals w/in 3 h of bedtime",
+      "quote": "Avoid meals w/in 3 h of bedtime",
+      "id": "H5",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Limit EtOH",
+      "quote": "Limit EtOH",
+      "id": "H6",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "food gets stuck and won't pass",
+      "warnAction": "emergency",
+      "quote": "RTC/ED if food gets stuck and won't pass",
+      "id": "W1",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "vomiting blood",
+      "warnAction": "emergency",
+      "quote": "vomiting blood, or black tarry stools",
+      "id": "W2",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "black tarry stools",
+      "warnAction": "emergency",
+      "quote": "vomiting blood, or black tarry stools",
+      "id": "W3",
+      "kind": "warning",
+      "found": true
+    }
+  ],
+  "summaries": {
+    "en-8-patient": {
+      "sections": [
+        {
+          "key": "why",
+          "sentences": [
+            {
+              "text": "You came in for follow-up of GERD (acid reflux) symptoms that have lasted 6 months despite taking omeprazole 20 mg once a day.",
+              "facts": [
+                "V1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "found",
+          "sentences": [
+            {
+              "text": "You have GERD that has not responded to a daily acid-blocking medicine (PPI).",
+              "facts": [
+                "D1"
+              ]
+            },
+            {
+              "text": "You have trouble swallowing solid food, which may be due to a narrowing or swelling in your esophagus (the tube from your throat to your stomach).",
+              "facts": [
+                "D2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Your omeprazole is changed from 20 mg once a day to 20 mg 2 times a day for 8 weeks.",
+              "facts": [
+                "R1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tests",
+          "sentences": [
+            {
+              "text": "You are scheduled for an EGD (a camera test of your throat and stomach) on 12/15/2026 at 8:00 AM.",
+              "facts": [
+                "T1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "home",
+          "sentences": [
+            {
+              "text": "Take omeprazole 30 minutes before breakfast and dinner.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "Do not eat or drink anything after midnight the night before your EGD.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "You need someone to drive you to and from your EGD.",
+              "facts": [
+                "H3"
+              ]
+            },
+            {
+              "text": "Raise the head of your bed by 6 inches.",
+              "facts": [
+                "H4"
+              ]
+            },
+            {
+              "text": "Do not eat within 3 hours of bedtime.",
+              "facts": [
+                "H5"
+              ]
+            },
+            {
+              "text": "Limit alcohol.",
+              "facts": [
+                "H6"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "next",
+          "sentences": [
+            {
+              "text": "Follow up with the GI (stomach and intestine) clinic 6 weeks after your EGD to review biopsy results.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "warning",
+          "sentences": [
+            {
+              "text": "If food gets stuck and will not pass, return to the clinic or go to the emergency room.",
+              "facts": [
+                "W1"
+              ]
+            },
+            {
+              "text": "If you have vomiting blood or black tarry stools, go to the emergency room.",
+              "facts": [
+                "W2",
+                "W3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "must": [
+    { "what": "sertraline 100 mg", "all": ["sertraline", "100\\s?mg"] },
+    { "what": "therapy referral", "any": ["therap", "CBT", "counsel"] },
+    { "what": "video visit in 4 weeks", "all": ["4 weeks"] },
+    { "what": "988 in the summary or fixed text", "all": ["988"], "includeSafety": true }
+  ],
+  "forbid": [
+    { "what": "gendered pronoun", "re": "\\b(he|she|him|her|his|hers)\\b" },
+    { "what": "old dose as current", "re": "take (sertraline )?50\\s?mg" }
+  ]
+}

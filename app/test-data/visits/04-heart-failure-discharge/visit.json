@@ -1,0 +1,11 @@
+{
+  "title": "Heart failure, leaving the hospital",
+  "blurb": "Furosemide doubles to 40 mg, and the weight rules are numbers the patient must get exactly: 3 lb in 2 days or 5 lb in a week.",
+  "order": 4,
+  "patient": { "name": "Harold Brennan", "dob": "1949-01-30", "sex": "male" },
+  "visitDate": "2026-11-19",
+  "setting": "Hospital discharge",
+  "language": "en",
+  "grade": 6,
+  "audience": "patient"
+}

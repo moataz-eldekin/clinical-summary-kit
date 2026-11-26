@@ -1,0 +1,275 @@
+{
+  "facts": [
+    {
+      "label": "blood pressure follow-up, lab results",
+      "quote": "Reason for visit: blood pressure follow-up, lab results.",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "Essential hypertension not controlled",
+      "name": "Essential hypertension",
+      "dose": "not controlled",
+      "quote": "Essential hypertension, not controlled.",
+      "id": "D1",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Hyponatremia",
+      "name": "Hyponatremia",
+      "dose": null,
+      "quote": "Hyponatremia, likely from hydrochlorothiazide.",
+      "id": "D2",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Blood pressure 156/94 (repeat 152/92)",
+      "name": "Blood pressure",
+      "dose": "156/94 (repeat 152/92)",
+      "quote": "BP 156/94 (repeat 152/92).",
+      "id": "D3",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Sodium 129 (low)",
+      "name": "Sodium",
+      "dose": "129 (low)",
+      "quote": "Sodium 129 (low)",
+      "id": "D4",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Potassium 3.4 (low-normal)",
+      "name": "Potassium",
+      "dose": "3.4 (low-normal)",
+      "quote": "potassium 3.4 (low-normal)",
+      "id": "D5",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Creatinine 0.9",
+      "name": "Creatinine",
+      "dose": "0.9",
+      "quote": "creatinine 0.9.",
+      "id": "D6",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Stop hydrochlorothiazide",
+      "name": "hydrochlorothiazide",
+      "dose": null,
+      "previousDose": null,
+      "frequency": null,
+      "duration": null,
+      "maxPerDay": null,
+      "action": "stop",
+      "quote": "STOP hydrochlorothiazide.",
+      "id": "R1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Start amlodipine 5 mg once daily",
+      "name": "amlodipine",
+      "dose": "5 mg",
+      "previousDose": null,
+      "frequency": "once daily",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "start",
+      "quote": "Start amlodipine 5 mg once daily.",
+      "id": "R2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Continue lisinopril 20 mg once daily",
+      "name": "lisinopril",
+      "dose": "20 mg",
+      "previousDose": null,
+      "frequency": "once daily",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "continue",
+      "quote": "Continue lisinopril 20 mg once daily.",
+      "id": "R3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "basic metabolic panel (sodium, potassium), in 2 weeks",
+      "name": "basic metabolic panel (sodium, potassium)",
+      "when": "in 2 weeks",
+      "date": null,
+      "quote": "Repeat basic metabolic panel (sodium, potassium) in 2 weeks.",
+      "id": "T1",
+      "kind": "test",
+      "found": true
+    },
+    {
+      "label": "Follow-up in 4 weeks",
+      "when": "in 4 weeks",
+      "date": null,
+      "quote": "Follow-up visit in 4 weeks.",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    },
+    {
+      "label": "Check BP at home once a day and bring the readings.",
+      "quote": "Check BP at home once a day and bring the readings.",
+      "id": "H1",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "severe headache with confusion, chest pain, or weakness on one side of the body",
+      "warnAction": "emergency",
+      "quote": "Go to the emergency department for severe headache with confusion, chest pain, or weakness on one side of the body.",
+      "id": "W1",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "ankle swelling or dizziness when standing up",
+      "warnAction": "call_clinic",
+      "quote": "Call the clinic for ankle swelling or dizziness when standing up.",
+      "id": "W2",
+      "kind": "warning",
+      "found": true
+    }
+  ],
+  "summaries": {
+    "es-6-patient": {
+      "sections": [
+        {
+          "key": "why",
+          "sentences": [
+            {
+              "text": "Usted vino para el control de su presión arterial y sus resultados de laboratorio.",
+              "facts": [
+                "V1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "found",
+          "sentences": [
+            {
+              "text": "Su presión arterial alta no está controlada.",
+              "facts": [
+                "D1"
+              ]
+            },
+            {
+              "text": "Su presión arterial fue 156/94 y al repetirla fue 152/92.",
+              "facts": [
+                "D3"
+              ]
+            },
+            {
+              "text": "Su nivel de sodio está bajo en 129, por causa probable de hydrochlorothiazide.",
+              "facts": [
+                "D2",
+                "D4"
+              ]
+            },
+            {
+              "text": "Su potasio está en 3.4, en el límite bajo de lo normal.",
+              "facts": [
+                "D5"
+              ]
+            },
+            {
+              "text": "Su creatinina está en 0.9.",
+              "facts": [
+                "D6"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Deje de tomar hydrochlorothiazide.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "Empiece a tomar amlodipine 5 mg, 1 vez al día. Es un medicamento nuevo.",
+              "facts": [
+                "R2"
+              ]
+            },
+            {
+              "text": "Siga tomando lisinopril 20 mg, 1 vez al día.",
+              "facts": [
+                "R3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tests",
+          "sentences": [
+            {
+              "text": "Le harán un panel metabólico básico (sodio, potasio) en 2 semanas.",
+              "facts": [
+                "T1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "home",
+          "sentences": [
+            {
+              "text": "Mida su presión arterial en casa 1 vez al día y traiga las lecturas.",
+              "facts": [
+                "H1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "next",
+          "sentences": [
+            {
+              "text": "Vuelva a su visita de control en 4 semanas.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "warning",
+          "sentences": [
+            {
+              "text": "Vaya al departamento de emergencias si tiene dolor de cabeza fuerte con confusión, dolor de pecho o debilidad en un lado del cuerpo.",
+              "facts": [
+                "W1"
+              ]
+            },
+            {
+              "text": "Llame a la clínica si tiene hinchazón en los tobillos o mareo al ponerse de pie.",
+              "facts": [
+                "W2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

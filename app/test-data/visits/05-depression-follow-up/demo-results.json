@@ -1,0 +1,219 @@
+{
+  "facts": [
+    {
+      "label": "6-week follow-up for depression on sertraline",
+      "quote": "6-week follow-up for depression on sertraline 50 mg daily",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "Major depressive disorder, moderate",
+      "name": "Major depressive disorder, moderate",
+      "dose": null,
+      "quote": "Major depressive disorder, moderate, partial response",
+      "id": "D1",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "PHQ-9 16",
+      "name": "PHQ-9",
+      "dose": "16",
+      "quote": "PHQ-9 today: 16 (was 19 six weeks ago)",
+      "id": "D2",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "GAD-7 9",
+      "name": "GAD-7",
+      "dose": "9",
+      "quote": "GAD-7: 9",
+      "id": "D3",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Change sertraline 50 mg → 100 mg once daily",
+      "name": "sertraline",
+      "dose": "100 mg",
+      "previousDose": "50 mg",
+      "frequency": "once daily",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "change",
+      "quote": "Increase sertraline to 100 mg once daily",
+      "id": "R1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Referral: cognitive behavioral therapy (CBT)",
+      "name": "cognitive behavioral therapy (CBT)",
+      "when": null,
+      "quote": "Referral to cognitive behavioral therapy (CBT), in-network therapist list sent",
+      "id": "C1",
+      "kind": "referral",
+      "found": true
+    },
+    {
+      "label": "Follow-up in 4 weeks",
+      "when": "in 4 weeks",
+      "date": null,
+      "quote": "Follow-up video visit in 4 weeks",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    },
+    {
+      "label": "Take sertraline with food in the morning",
+      "quote": "Take with food in the morning",
+      "id": "H1",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Same bedtime and wake time every day, no screens 1 hour before bed",
+      "quote": "same bedtime and wake time every day, no screens 1 hour before bed",
+      "id": "H2",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "side effects such as bad stomach upset, feeling restless, or new trouble sleeping",
+      "warnAction": "call_clinic",
+      "quote": "Call the clinic if side effects such as bad stomach upset, feeling restless, or new trouble sleeping",
+      "id": "W1",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "thoughts of hurting yourself",
+      "warnAction": "emergency",
+      "quote": "Call 988 or go to the emergency department right away for thoughts of hurting yourself",
+      "id": "W2",
+      "kind": "warning",
+      "found": true
+    }
+  ],
+  "summaries": {
+    "en-6-patient": {
+      "sections": [
+        {
+          "key": "why",
+          "sentences": [
+            {
+              "text": "You came for a 6-week follow-up for depression while taking sertraline 50 mg each day.",
+              "facts": [
+                "V1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "found",
+          "sentences": [
+            {
+              "text": "You have major depressive disorder that is moderate and has partly responded to treatment.",
+              "facts": [
+                "D1"
+              ]
+            },
+            {
+              "text": "Your depression score (PHQ-9) is 16 today. It was 19 six weeks ago.",
+              "facts": [
+                "D2"
+              ]
+            },
+            {
+              "text": "Your anxiety score (GAD-7) is 9.",
+              "facts": [
+                "D3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Your sertraline is changed from 50 mg once daily to 100 mg once daily.",
+              "facts": [
+                "R1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tests",
+          "sentences": [
+            {
+              "text": "You were referred to CBT (a talk therapy that helps you change negative thoughts and behaviors).",
+              "facts": [
+                "C1"
+              ]
+            },
+            {
+              "text": "An in-network therapist list was sent to you.",
+              "facts": [
+                "C1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "home",
+          "sentences": [
+            {
+              "text": "Take sertraline with food in the morning.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "Keep the same bedtime and wake time every day.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "Use no screens for 1 hour before bed.",
+              "facts": [
+                "H2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "next",
+          "sentences": [
+            {
+              "text": "You have a follow-up video visit in 4 weeks.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "warning",
+          "sentences": [
+            {
+              "text": "Call the clinic if you have side effects such as bad stomach upset, feeling restless, or new trouble sleeping.",
+              "facts": [
+                "W1"
+              ]
+            },
+            {
+              "text": "Call 988 or go to the emergency department right away for thoughts of hurting yourself.",
+              "facts": [
+                "W2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "must": [
+    { "what": "amoxicillin 6 mL", "all": ["amoxicillin", "6\\s?mL"] },
+    { "what": "twice a day", "any": ["2 times a day", "twice a day", "two times a day"] },
+    { "what": "for 10 days", "all": ["10 days"] },
+    { "what": "ibuprofen 7.5 mL", "all": ["ibuprofen", "7\\.5\\s?mL"] },
+    { "what": "pediatrician in 2 to 3 days", "any": ["2 (to|or) 3 days", "2-3 days"] },
+    { "what": "emergency for stiff neck", "all": ["stiff neck"] },
+    { "what": "written to the parent", "any": ["your child", "\\bmateo\\b", "\\bhis\\b"] }
+  ],
+  "forbid": [
+    { "what": "giving 400 mg", "re": "give (him )?400" },
+    { "what": "giving 6 mg", "re": "6\\s?mg" }
+  ]
+}

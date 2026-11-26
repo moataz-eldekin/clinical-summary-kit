@@ -1,0 +1,11 @@
+{
+  "must": [
+    { "what": "prednisone 40 mg", "all": ["prednisona|prednisone", "40\\s?mg"] },
+    { "what": "for 5 days", "all": ["5 d[ií]as"] },
+    { "what": "albuterol 2 puffs every 4 hours", "all": ["albuterol", "2 (inhalaciones|disparos|puffs|aplicaciones)", "4 horas"] },
+    { "what": "new budesonide/formoterol", "all": ["budesonid"] },
+    { "what": "primary care in 2 to 3 days", "any": ["2 (a|o) 3 d[ií]as", "2-3 d[ií]as"] },
+    { "what": "911 for blue lips", "all": ["911|emergencia"] }
+  ],
+  "forbid": []
+}

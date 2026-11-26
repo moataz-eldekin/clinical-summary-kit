@@ -1,0 +1,13 @@
+{
+  "must": [
+    { "what": "new metformin dose", "all": ["metformin", "1000\\s?mg"] },
+    { "what": "twice a day", "any": ["2 times a day", "twice a day", "two times a day", "morning and (at )?(night|evening)"] },
+    { "what": "eye exam referral", "any": ["eye"] },
+    { "what": "A1c again in 3 months", "all": ["3 months"] },
+    { "what": "keep taking atorvastatin", "all": ["atorvastatin", "20\\s?mg"] },
+    { "what": "call if sugar above 300", "all": ["300"] }
+  ],
+  "forbid": [
+    { "what": "old dose as current", "re": "take (metformin )?500" }
+  ]
+}

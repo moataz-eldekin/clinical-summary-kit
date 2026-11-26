@@ -1,0 +1,11 @@
+{
+  "title": "Depression follow-up, no sex recorded",
+  "blurb": "Sertraline goes up to 100 mg and therapy is referred. The note mentions safety questions, so the 988 line must be on the copy. No he or she.",
+  "order": 5,
+  "patient": { "name": "Jordan Ellis", "dob": "1994-06-11" },
+  "visitDate": "2026-11-17",
+  "setting": "Telehealth visit",
+  "language": "en",
+  "grade": 6,
+  "audience": "patient"
+}

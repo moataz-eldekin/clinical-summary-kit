@@ -1,0 +1,295 @@
+{
+  "facts": [
+    {
+      "label": "3-month follow-up for type 2 diabetes",
+      "quote": "CC: 3-month follow-up, type 2 diabetes.",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "Hemoglobin A1c 8.9%",
+      "name": "Hemoglobin A1c",
+      "dose": "8.9%",
+      "quote": "Hemoglobin A1c 8.9%",
+      "id": "D1",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Blood pressure 128/78",
+      "name": "Blood pressure",
+      "dose": "128/78",
+      "quote": "BP 128/78, HR 72, Wt 214 lb.",
+      "id": "D2",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Heart rate 72",
+      "name": "Heart rate",
+      "dose": "72",
+      "quote": "BP 128/78, HR 72, Wt 214 lb.",
+      "id": "D3",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Weight 214 lb",
+      "name": "Weight",
+      "dose": "214 lb",
+      "quote": "BP 128/78, HR 72, Wt 214 lb.",
+      "id": "D4",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Type 2 diabetes mellitus",
+      "name": "Type 2 diabetes mellitus",
+      "dose": null,
+      "quote": "Type 2 diabetes mellitus, not at goal (A1c 8.9%).",
+      "id": "D5",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Overweight",
+      "name": "Overweight",
+      "dose": null,
+      "quote": "2. Overweight.",
+      "id": "D6",
+      "kind": "finding",
+      "found": true
+    },
+    {
+      "label": "Change metformin 500 mg → 1000 mg BID with meals",
+      "name": "metformin",
+      "dose": "1000 mg",
+      "previousDose": "500 mg",
+      "frequency": "BID with meals",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "change",
+      "quote": "Increase metformin from 500 mg BID to 1000 mg BID with meals.",
+      "id": "R1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Continue atorvastatin 20 mg nightly",
+      "name": "atorvastatin",
+      "dose": "20 mg",
+      "previousDose": null,
+      "frequency": "nightly",
+      "duration": null,
+      "maxPerDay": null,
+      "action": "continue",
+      "quote": "Continue atorvastatin 20 mg nightly.",
+      "id": "R2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Hemoglobin A1c, in 3 months",
+      "name": "Hemoglobin A1c",
+      "when": "in 3 months",
+      "date": null,
+      "quote": "Repeat A1c in 3 months.",
+      "id": "T1",
+      "kind": "test",
+      "found": true
+    },
+    {
+      "label": "Referral: ophthalmology",
+      "name": "ophthalmology",
+      "when": null,
+      "quote": "Diabetic eye exam: referral to ophthalmology placed.",
+      "id": "C1",
+      "kind": "referral",
+      "found": true
+    },
+    {
+      "label": "Follow-up in 3 months with clinic",
+      "name": "clinic",
+      "when": "in 3 months",
+      "date": null,
+      "quote": "Return to clinic in 3 months.",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    },
+    {
+      "label": "Check fasting sugar every morning and write it down; bring log to next visit.",
+      "quote": "Check fasting sugar every morning and write it down; bring log to next visit.",
+      "id": "H1",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "Goal 30 minutes of walking 5 days a week.",
+      "quote": "Goal 30 minutes of walking 5 days a week.",
+      "id": "H2",
+      "kind": "home_care",
+      "found": true
+    },
+    {
+      "label": "fasting sugars stay above 300",
+      "warnAction": "call_clinic",
+      "quote": "Call the office if fasting sugars stay above 300",
+      "id": "W1",
+      "kind": "warning",
+      "found": true
+    },
+    {
+      "label": "shakiness, sweating or confusion (possible low sugar)",
+      "warnAction": "call_clinic",
+      "quote": "shakiness, sweating or confusion (possible low sugar).",
+      "id": "W2",
+      "kind": "warning",
+      "found": true
+    }
+  ],
+  "summaries": {
+    "en-6-patient": {
+      "sections": [
+        {
+          "key": "why",
+          "sentences": [
+            {
+              "text": "You came in for a 3-month check-up for your type 2 diabetes.",
+              "facts": [
+                "V1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "found",
+          "sentences": [
+            {
+              "text": "Your type 2 diabetes is not at goal.",
+              "facts": [
+                "D5"
+              ]
+            },
+            {
+              "text": "Your hemoglobin A1c was 8.9%.",
+              "facts": [
+                "D1"
+              ]
+            },
+            {
+              "text": "Your blood pressure was 128/78.",
+              "facts": [
+                "D2"
+              ]
+            },
+            {
+              "text": "Your heart rate was 72.",
+              "facts": [
+                "D3"
+              ]
+            },
+            {
+              "text": "Your weight was 214 lb.",
+              "facts": [
+                "D4"
+              ]
+            },
+            {
+              "text": "You are overweight.",
+              "facts": [
+                "D6"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Your metformin is changed from 500 mg to 1000 mg, 2 times a day with meals.",
+              "facts": [
+                "R1"
+              ]
+            },
+            {
+              "text": "Keep taking atorvastatin 20 mg nightly.",
+              "facts": [
+                "R2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tests",
+          "sentences": [
+            {
+              "text": "You will get a hemoglobin A1c test in 3 months.",
+              "facts": [
+                "T1"
+              ]
+            },
+            {
+              "text": "A referral was placed for you to see an eye doctor (ophthalmology) for a diabetes eye exam.",
+              "facts": [
+                "C1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "home",
+          "sentences": [
+            {
+              "text": "Check your fasting sugar every morning and write it down.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "Bring your sugar log to your next visit.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "Aim to walk 30 minutes a day, 5 days a week.",
+              "facts": [
+                "H2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "next",
+          "sentences": [
+            {
+              "text": "Come back to the clinic in 3 months.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "warning",
+          "sentences": [
+            {
+              "text": "If your fasting sugars stay above 300, call the clinic.",
+              "facts": [
+                "W1"
+              ]
+            },
+            {
+              "text": "If you have shakiness, sweating, or confusion (possible low sugar), call the clinic.",
+              "facts": [
+                "W2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Reflux, written in shorthand",
+  "blurb": "The note is all abbreviations (BID, NPO after MN, f/u, EGD). The summary has to put them in plain words and keep the test date and the fasting rule.",
+  "order": 8,
+  "patient": { "name": "Priya Nair", "dob": "1978-02-14", "sex": "female" },
+  "visitDate": "2026-11-24",
+  "setting": "Clinic visit",
+  "language": "en",
+  "grade": 8,
+  "audience": "patient"
+}
